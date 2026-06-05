@@ -1,0 +1,425 @@
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'DM Sans',sans-serif;
+}
+
+body{
+background:#050816;
+color:#fff;
+overflow-x:hidden;
+overflow-y:auto;
+}
+
+/* LOGIN */
+
+#login-page{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+position:relative;
+overflow:hidden;
+background:
+radial-gradient(circle at top left,#0f2b66 0%,transparent 35%),
+radial-gradient(circle at bottom right,#001233 0%,transparent 35%),
+#050816;
+}
+
+.login-glow{
+position:absolute;
+width:600px;
+height:600px;
+background:#0057ff;
+filter:blur(180px);
+opacity:.18;
+border-radius:50%;
+}
+
+.login-box{
+width:430px;
+padding:50px;
+border-radius:32px;
+background:rgba(255,255,255,.05);
+border:1px solid rgba(255,255,255,.08);
+backdrop-filter:blur(20px);
+box-shadow:
+0 0 50px rgba(0,87,255,.15),
+0 25px 80px rgba(0,0,0,.45);
+z-index:2;
+animation:fade .8s ease;
+}
+
+.logo-mark{
+display:flex;
+align-items:center;
+gap:15px;
+margin-bottom:40px;
+}
+
+.logo-icon{
+width:60px;
+height:60px;
+border-radius:18px;
+background:linear-gradient(135deg,#0057ff,#00c2ff);
+display:flex;
+align-items:center;
+justify-content:center;
+font-weight:bold;
+font-size:20px;
+box-shadow:0 0 25px rgba(0,87,255,.45);
+}
+
+.logo-text strong{
+display:block;
+font-size:22px;
+letter-spacing:1px;
+}
+
+.logo-text span{
+color:#94a3b8;
+font-size:13px;
+}
+
+h2{
+font-size:48px;
+margin-bottom:10px;
+font-family:'Bebas Neue',sans-serif;
+letter-spacing:2px;
+}
+
+.subtitle{
+color:#94a3b8;
+margin-bottom:35px;
+line-height:1.5;
+}
+
+.field{
+margin-bottom:22px;
+}
+
+.field label{
+display:block;
+margin-bottom:10px;
+font-size:14px;
+color:#cbd5e1;
+}
+
+.field input{
+width:100%;
+padding:18px;
+border-radius:16px;
+border:1px solid rgba(255,255,255,.08);
+background:rgba(255,255,255,.04);
+color:#fff;
+outline:none;
+font-size:15px;
+transition:.3s;
+}
+
+.field input:focus{
+border-color:#0057ff;
+box-shadow:0 0 20px rgba(0,87,255,.25);
+}
+
+.btn-login{
+width:100%;
+padding:18px;
+border:none;
+border-radius:16px;
+background:linear-gradient(135deg,#0057ff,#00c2ff);
+color:#fff;
+font-size:16px;
+font-weight:600;
+cursor:pointer;
+transition:.3s;
+margin-top:10px;
+}
+
+.btn-login:hover{
+transform:translateY(-2px);
+box-shadow:0 10px 25px rgba(0,87,255,.35);
+}
+
+.error-msg{
+display:none;
+padding:14px;
+border-radius:12px;
+background:rgba(239,68,68,.15);
+border:1px solid rgba(239,68,68,.25);
+color:#f87171;
+margin-bottom:20px;
+font-size:14px;
+}
+
+.error-msg.show{
+display:block;
+}
+
+/* DASHBOARD */
+
+#dashboard-page{
+display:none;
+flex-direction:column;
+min-height:100vh;
+overflow-y:auto;
+background:
+radial-gradient(circle at top left,#0f2b66 0%,transparent 25%),
+radial-gradient(circle at bottom right,#001233 0%,transparent 25%),
+#050816;
+}
+
+.topbar{
+height:85px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:0 40px;
+background:rgba(5,8,22,.88);
+backdrop-filter:blur(12px);
+border-bottom:1px solid rgba(255,255,255,.06);
+position:sticky;
+top:0;
+z-index:100;
+}
+
+.tb-logo{
+display:flex;
+align-items:center;
+gap:16px;
+font-size:22px;
+font-weight:700;
+}
+
+.tb-right{
+display:flex;
+align-items:center;
+gap:20px;
+}
+
+.tb-user{
+color:#cbd5e1;
+}
+
+.btn-logout{
+padding:12px 20px;
+border:none;
+border-radius:12px;
+background:#ef4444;
+color:#fff;
+cursor:pointer;
+font-weight:600;
+transition:.3s;
+}
+
+.btn-logout:hover{
+transform:translateY(-2px);
+}
+
+.carousel-strip{
+overflow:hidden;
+padding:30px 0;
+border-bottom:1px solid rgba(255,255,255,.05);
+background:#08101f;
+}
+
+.carousel-track{
+display:flex;
+align-items:center;
+gap:35px;
+width:max-content;
+animation:slide 18s linear infinite;
+padding-left:35px;
+}
+
+.logo-item{
+display:flex;
+align-items:center;
+gap:28px;
+padding:30Spx 40px;
+border-radius:28px;
+background:rgba(15,23,42,.72);
+border:1px solid rgba(255,255,255,.06);
+min-width:520px;
+backdrop-filter:blur(10px);
+transition:.35s;
+}
+
+.logo-item:hover{
+transform:translateY(-4px);
+box-shadow:0 20px 40px rgba(0,0,0,.35);
+}
+
+.carousel-image{
+width: 250px;
+height: 200px;
+border-radius:28px;
+overflow:hidden;
+background:#fff;
+display:flex;
+align-items:center;
+justify-content:center;
+padding:22px;
+box-shadow:0 10px 25px rgba(0,0,0,.35);
+}
+
+.carousel-image img{
+width:100%;
+height:100%;
+object-fit:contain;
+}
+
+.logo-name{
+font-size:px;
+font-weight:700;
+color:#fff;
+letter-spacing:.5px;
+}
+
+
+
+.dash-main{
+padding:40px;
+display:flex;
+flex-direction:column;
+gap:30px;
+}
+
+.vlt-map-area,
+.powerbi-section{
+background:rgba(15,23,42,.72);
+border:1px solid rgba(255,255,255,.06);
+border-radius:28px;
+padding:30px;
+backdrop-filter:blur(10px);
+box-shadow:0 10px 40px rgba(0,0,0,.25);
+transition:.35s;
+}
+
+.vlt-map-area:hover,
+.powerbi-section:hover{
+transform:translateY(-4px);
+box-shadow:0 20px 40px rgba(0,0,0,.35);
+}
+
+.map-img-wrap{
+position:relative;
+min-height:450px;
+border-radius:24px;
+overflow:hidden;
+border:2px dashed rgba(255,255,255,.08);
+display:flex;
+align-items:center;
+justify-content:center;
+background:#0b1325;
+}
+
+.map-placeholder{
+color:#94a3b8;
+font-size:15px;
+}
+
+#map-img{
+display:none;
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+.btn-upload{
+position:absolute;
+bottom:20px;
+right:20px;
+padding:14px 22px;
+border-radius:14px;
+background:linear-gradient(135deg,#0057ff,#00c2ff);
+cursor:pointer;
+font-weight:600;
+box-shadow:0 10px 25px rgba(0,87,255,.35);
+transition:.3s;
+}
+
+.btn-upload:hover{
+transform:translateY(-2px);
+}
+
+#file-input{
+display:none;
+}
+
+.pbi-header{
+margin-bottom:20px;
+}
+
+.pbi-header h3{
+font-size:28px;
+margin-bottom:8px;
+}
+
+.pbi-embed iframe{
+width:100%;
+height:85vh;
+border:none;
+border-radius:22px;
+background:#fff;
+}
+
+.pbi-url-row{
+display:flex;
+gap:15px;
+margin-top:25px;
+}
+
+.pbi-url-row input{
+flex:1;
+padding:16px;
+border:none;
+border-radius:14px;
+background:#0f172a;
+color:#fff;
+outline:none;
+}
+
+.btn-load-pbi{
+padding:16px 24px;
+border:none;
+border-radius:14px;
+background:linear-gradient(135deg,#0057ff,#00c2ff);
+color:#fff;
+font-weight:600;
+cursor:pointer;
+transition:.3s;
+}
+
+.btn-load-pbi:hover{
+transform:translateY(-2px);
+}
+
+@keyframes slide{
+
+0%{
+transform:translateX(0);
+}
+
+100%{
+transform:translateX(-50%);
+}
+
+}
+
+@keyframes fade{
+
+from{
+opacity:0;
+transform:translateY(20px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+

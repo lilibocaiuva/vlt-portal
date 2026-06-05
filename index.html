@@ -1,0 +1,288 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>VLT Portal</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- LOGIN -->
+<div id="login-page">
+
+    <div class="login-glow"></div>
+
+    <div class="login-box">
+
+        <div class="logo-mark">
+
+            <div class="logo-icon">
+                VLT
+            </div>
+
+            <div class="logo-text">
+
+                <strong>VLT PORTAL</strong>
+
+                <span>Sistema de Gestão</span>
+
+            </div>
+
+        </div>
+
+        <h2>Bem-vindo</h2>
+
+        <p class="subtitle">
+            Faça login para acessar o painel
+        </p>
+
+        <div class="field">
+
+            <label>Usuário</label>
+
+            <input type="text" id="username">
+
+        </div>
+
+        <div class="field">
+
+            <label>Senha</label>
+
+            <input type="password" id="password">
+
+        </div>
+
+        <div class="error-msg" id="error-msg">
+            Usuário ou senha incorretos
+        </div>
+
+        <button class="btn-login" onclick="doLogin()">
+            Entrar
+        </button>
+
+    </div>
+
+</div>
+
+<!-- DASHBOARD -->
+<div id="dashboard-page">
+
+    <!-- TOPBAR -->
+    <header class="topbar">
+
+        <div class="tb-logo">
+
+            <div class="logo-icon">
+                VLT
+            </div>
+
+            <strong>VLT Portal</strong>
+
+        </div>
+
+        <div class="tb-right">
+
+            <div class="tb-user">
+                Olá, <span id="user-display">Admin</span>
+            </div>
+
+            <button class="btn-logout" onclick="doLogout()">
+                Sair
+            </button>
+
+        </div>
+
+    </header>
+
+    <!-- CAROUSEL -->
+    <div class="carousel-strip">
+
+        <div class="carousel-track">
+
+            <!-- BLOCO 1 -->
+
+            <div class="logo-item">
+
+                <div class="carousel-image">
+                    <img src="img/logo-ctb.jpg" alt="CBTU">
+                </div>
+
+                <div class="logo-name">
+                    CBTU
+                </div>
+
+            </div>
+
+            <div class="logo-item">
+
+                <div class="carousel-image">
+                    <img src="img/logo-engevx.jpg" alt="Engevix">
+                </div>
+
+                <div class="logo-name">
+                    Engevix
+                </div>
+
+            </div>
+
+            <div class="logo-item">
+
+                <div class="carousel-image">
+                    <img src="img/logo-govba.png" alt="Governo BA">
+                </div>
+
+                <div class="logo-name">
+                    Governo BA
+                </div>
+
+            </div>
+
+            <div class="logo-item">
+
+                <div class="carousel-image">
+                    <img src="img/rk-logo.png" alt="RK Engenharia">
+                </div>
+
+                <div class="logo-name">
+                    RK Engenharia
+                </div>
+
+            </div>
+
+            <!-- BLOCO 2 -->
+
+            <div class="logo-item">
+
+                <div class="carousel-image">
+                    <img src="img/logo-ctb.jpg" alt="CBTU">
+                </div>
+
+                <div class="logo-name">
+                    CBTU
+                </div>
+
+            </div>
+
+            <div class="logo-item">
+
+                <div class="carousel-image">
+                    <img src="img/logo-engevx.jpg" alt="Engevix">
+                </div>
+
+                <div class="logo-name">
+                    Engevix
+                </div>
+
+            </div>
+
+            <div class="logo-item">
+
+                <div class="carousel-image">
+                    <img src="img/logo-govba.png" alt="Governo BA">
+                </div>
+
+                <div class="logo-name">
+                    Governo BA
+                </div>
+
+            </div>
+
+            <div class="logo-item">
+
+                <div class="carousel-image">
+                    <img src="img/rk-logo.png" alt="RK Engenharia">
+                </div>
+
+                <div class="logo-name">
+                    RK Engenharia
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- MAIN -->
+    <main class="dash-main">
+
+        <!-- MAPA -->
+        <div class="vlt-map-area">
+
+            <div class="map-img-wrap">
+
+                <img id="map-img" src="" alt="Mapa">
+
+                <div class="map-placeholder" id="map-placeholder">
+
+                    <p>Insira uma imagem do mapa</p>
+
+                </div>
+
+                <label class="btn-upload" for="file-input">
+                    Inserir Imagem
+                </label>
+
+                <input
+                type="file"
+                id="file-input"
+                accept="image/*"
+                onchange="loadMapImage(event)">
+
+            </div>
+
+        </div>
+
+        <!-- POWER BI -->
+        <div class="powerbi-section">
+
+            <div class="pbi-header">
+
+                <h3>Power BI Dashboard</h3>
+
+            </div>
+
+            <div class="pbi-embed">
+
+                <iframe
+                id="pbi-iframe"
+                src="about:blank"
+                allowfullscreen>
+                </iframe>
+
+            </div>
+
+            <div class="pbi-url-row">
+
+                <input
+                type="text"
+                id="pbi-url"
+                placeholder="Cole URL do Power BI">
+
+                <button class="btn-load-pbi" onclick="loadPBI()">
+                    Carregar
+                </button>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
